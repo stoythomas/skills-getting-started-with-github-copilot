@@ -142,3 +142,62 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+/* Participants list styles */
+.participants {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #e0e0e0;
+}
+
+.participants h5 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.participants-list {
+  list-style: disc;
+  margin: 0 0 0 18px;
+  padding: 0;
+  max-height: 160px;
+  overflow: auto;
+}
+
+.participants-list li {
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, rgba(250,250,250,1), rgba(245,247,255,1));
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #333;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+}
+
+.delete-icon {
+  cursor: pointer;
+  color: #666;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.delete-icon:hover {
+  color: #d32f2f;
+  background-color: rgba(211, 47, 47, 0.1);
+}
+
+/* subtle empty state for participants */
+.participants-empty {
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+  padding: 6px 8px;
+}
