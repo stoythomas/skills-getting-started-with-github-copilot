@@ -1,2 +1,5 @@
-fastapi
-uvicorn
+fastapi[all]>=0.68.0,<1.0.0
+uvicorn>=0.15.0,<1.0.0
+pytest>=6.0.0,<7.0.0
+httpx>=0.24.0,<1.0.0
+python-multipart>=0.0.5,<1.0.0
